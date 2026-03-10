@@ -210,7 +210,7 @@ import About from './pages/About'
 import Contact from './pages/Contact'
 import Profile from './pages/Profile'
 import Notfound from './pages/Notfound'
-import Fetch from './pages/Fetch'
+// import Fetch from './pages/Fetch'
 import Formikk from './pages/Formikk'
 import LoginPage from './pages/Login'
 import AuthGuard from './auth/AuthGuard'
@@ -234,7 +234,7 @@ const App = () => {
           <Route path="/about" element={<About />} />
 
           <Route path="/contact" element={<Contact />} />
-          <Route path="/fetch" element={<Fetch />} />
+          {/* <Route path="/fetch" element={<Fetch />} /> */}
           <Route path="/formikk" element={<Formikk />} />
                     <Route path="/addproduct" element={<AddProduct/>} />
 
