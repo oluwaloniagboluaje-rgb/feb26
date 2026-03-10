@@ -60,8 +60,8 @@ const AddProductPage = () => {
       
       return errors;
     },
-    onSubmit: (values, { resetForm }) => {
-      let response = await 
+    onSubmit: async(values, { resetForm }) => {
+      let response = await axios.post("")
       console.log('Product added:', values);
       alert('Product added successfully! (check console)');
       resetForm();
